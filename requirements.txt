@@ -1,0 +1,10 @@
+# launcher.py eksik olanları otomatik kurar; bu liste referans içindir.
+vllm
+pyngrok
+fastapi
+uvicorn
+httpx
+anyio
+requests
+psutil
+pillow
